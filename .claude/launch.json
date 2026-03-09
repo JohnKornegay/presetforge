@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "presetforge",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["C:\\Users\\johnk\\OneDrive\\lightroom-preset-gen\\test-server.js"],
+      "port": 3000
+    }
+  ]
+}
